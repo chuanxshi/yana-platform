@@ -14,3 +14,4 @@ The platform surfaces upstream risk that is typically invisible in RFQs, specifi
 - `styles.css` — minimalist, responsive styles (aligned with Yana site and HRF typography)  
 
 No build step; open `index.html` in a browser or serve the directory statically.
+ad
